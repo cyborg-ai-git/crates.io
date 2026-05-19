@@ -8,10 +8,10 @@ edition = "2021"
 workspace = true
 
 [dependencies]
-diesel = "=2.2.7"
+diesel = "=2.2.12"
 diesel_full_text_search = "=2.2.0"
 
 [dev-dependencies]
 crates_io_test_db = { path = "../crates_io_test_db" }
-diesel-async = { version = "=0.5.2", features = ["postgres"] }
-tokio = { version = "=1.43.0", features = ["macros", "rt"] }
+diesel-async = { version = "=0.6.1", features = ["postgres"] }
+tokio = { version = "=1.43.1", features = ["macros", "rt"] }
